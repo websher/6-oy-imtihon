@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer components {
+  .container {
+    @apply max-w-7xl mx-auto;
+  }
+}
+@layer components {
+  .mini-container {
+    @apply max-w-3xl mx-auto;
+  }
+}
